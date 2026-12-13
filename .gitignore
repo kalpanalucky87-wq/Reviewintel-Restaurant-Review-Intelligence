@@ -1,0 +1,17 @@
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Python / FastAPI
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment secrets
+.env
+backend/.env
+*.db
+*.sqlite3
