@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #ffffff;
+  --bg-card: #fffbf5;
+  --bg-hero-start: #ffffff;
+  --bg-hero-end: #fff7ec;
+  --bg-surface-subtle: #f9f3eb;
+  --accent-primary: #993c1d;
+  --accent-primary-hover: #7d3016;
+  --accent-tint: #fbf1ed;
+  --accent-border: #ead2c8;
+  --text-primary: #1f1917;
+  --text-secondary: #5c524e;
+  --border-subtle: #ede3d7;
+  --shadow-card: 0 1px 3px rgba(31, 25, 23, 0.04);
+  --radius-card: 16px;
+  --pad-card: 24px;
+  --sentiment-positive: #15803d;
+  --sentiment-positive-bg: #ecfdf5;
+  --sentiment-neutral: #b45309;
+  --sentiment-neutral-bg: #fffbeb;
+  --sentiment-negative: #b91c1c;
+  --sentiment-negative-bg: #fef2f2;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+.ri-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.ri-hero {
+  background: linear-gradient(180deg, var(--bg-hero-start) 0%, var(--bg-hero-end) 100%);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
